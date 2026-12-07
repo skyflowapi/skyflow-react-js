@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v2
       - uses: actions/setup-node@v1
         with:
-          node-version: 14.17.6
+          node-version: 20
 
       - name: install node_modules
         run: npm install --ignore-scripts
@@ -23,10 +23,20 @@ jobs:
       - name: Get test coverage
         run: npm run test:cov
 
-      - name: Codecov
+      - name: Codecov (skyflow-react-js)
         uses: codecov/codecov-action@v2.1.0
         with:
           token: ${{ secrets.CODECOV_REPO_UPLOAD_TOKEN }}
-          files: coverage/lcov.info
+          files: packages/skyflow-react-js/coverage/lcov.info
+          flags: skyflow-react-js
           name: codecov-skyflow-react
+          verbose: true
+
+      - name: Codecov (skyflow-flowvault-react-js)
+        uses: codecov/codecov-action@v2.1.0
+        with:
+          token: ${{ secrets.CODECOV_REPO_UPLOAD_TOKEN }}
+          files: packages/skyflow-flowvault-react-js/coverage/lcov.info
+          flags: skyflow-flowvault-react-js
+          name: codecov-skyflow-flowvault-react
           verbose: true

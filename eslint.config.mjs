@@ -10,7 +10,11 @@ import prettierConfig from 'eslint-config-prettier';
 export default [
   js.configs.recommended,
   {
-    files: ['src/**/*.{js,jsx,ts,tsx}', 'tests/**/*.{js,jsx,ts,tsx}'],
+    files: [
+      'core/**/*.{ts,tsx}',
+      'packages/*/src/**/*.{js,jsx,ts,tsx}',
+      'packages/*/tests/**/*.{js,jsx,ts,tsx}',
+    ],
     languageOptions: {
       ecmaVersion: 'latest',
       sourceType: 'module',
