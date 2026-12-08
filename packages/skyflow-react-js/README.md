@@ -773,7 +773,7 @@ const elementValueMatchRule = {
 
 #### Example usage of custom validations
 
-The sample [code snippet](https://github.com/skyflowapi/skyflow-react-js/blob/main/samples/SkyflowElements/src/components/CustomValidations/index.tsx) for using custom validations:
+The sample [code snippet](https://github.com/skyflowapi/skyflow-react-js/blob/main/packages/skyflow-react-js/samples/SkyflowElements/src/components/CustomValidations/index.tsx) for using custom validations:
 
 ```jsx
 /*
