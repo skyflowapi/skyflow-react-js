@@ -59,8 +59,7 @@ Planned for task 5 alongside the other collect elements, on `createCollectElemen
 ## Blockers and open questions
 
 1. **No published `skyflow-flowvault-js` has file elements.** npm `latest` is `1.0.0`, from before SK-3346. Task 5's file elements cannot build or ship until that release; then bump `^1.0.0`.
-2. **`uploadMultipleFiles` typing.** Published `1.0.0` omits it from `ComposableElement`. The SK-3346 core types it as `(metaData?, uploadOptions?: Record<string, any>) => Promise<unknown>`. It should be `(options?: FileUploadOptions) => Promise<UploadFilesResponse>` on the public type.
+2. **`uploadMultipleFiles` typing.** Published `1.0.0` omits it from `ComposableElement`. In SK-3346 it is `(metaData?: MetaData) => Promise<unknown>` on `ComposableElement`, while FlowVault resolves with `UploadFilesResponse` (`{ fileUploadResponse?, errorResponse? }`). The public type should be `(metaData?: MetaData) => Promise<UploadFilesResponse>`. Files upload to cloud storage through a signed URL, so there is no `returnFileMetadata` (or `stripImageMetadata` / `fileName`) option.
 3. **`MULTI_FILE_INPUT` works only in a composable container.** Should the props type enforce it?
 4. **Release workflows for FlowVault** (task 8): `common-release.yml`, FlowVault release and beta workflows, and excluding `flowvault-*` tags from the Skyvault beta glob.
-5. **Design doc update**: file elements in scope, and the differences above.
-6. **Lint baseline**: `core/` and this package are lint-clean, but the existing Skyvault `src/` has ~450 auto-fixable lint errors on `main`. CI does not run lint.
+5. **Lint baseline**: `core/` and this package are lint-clean, but the existing Skyvault `src/` has ~450 auto-fixable lint errors on `main`. CI does not run lint.

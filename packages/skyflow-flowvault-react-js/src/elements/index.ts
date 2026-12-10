@@ -46,13 +46,12 @@ export interface ICollectElementOptions {
   // FlowVault only.
   returnMockValue?: boolean
   // File elements (FILE_INPUT, MULTI_FILE_INPUT). Need a skyflow-flowvault-js
-  // release with file elements (SK-3346).
+  // release with file elements (SK-3346). Files go to cloud storage through a
+  // signed URL, not through Skyflow, so the skyflow-js options returnFileMetadata,
+  // stripImageMetadata and fileName do not apply.
   allowedFileType?: string[]
   blockEmptyFiles?: boolean
   preserveFileName?: boolean
-  fileName?: string
-  stripImageMetadata?: boolean
-  returnFileMetadata?: boolean
   maxFileSize?: number
   maxFileCount?: number
 }
