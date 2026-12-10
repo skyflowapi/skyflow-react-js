@@ -16,16 +16,17 @@ jobs:
 
       - uses: actions/setup-node@v1
         with:
-          node-version: 14.17.6
+          node-version: 20
           registry-url: 'https://registry.npmjs.org'
 
       - name: install modules
         run: npm install --ignore-scripts
 
       - name: Build
-        run: npm run build
+        run: npm run build -w skyflow-react-js
 
       - name: publish to npm
+        working-directory: packages/skyflow-react-js
         run: npm publish --tag beta
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

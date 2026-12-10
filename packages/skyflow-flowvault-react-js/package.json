@@ -1,0 +1,43 @@
+{
+  "name": "skyflow-flowvault-react-js",
+  "version": "0.1.0",
+  "description": "Skyflow FlowVault React SDK",
+  "homepage": "https://github.com/skyflowapi/skyflow-react-js",
+  "main": "lib/index.js",
+  "module": "lib/index.mjs",
+  "types": "lib/index.d.ts",
+  "files": [
+    "lib"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "type-check": "tsc --noEmit",
+    "test": "jest",
+    "test:cov": "jest --coverage"
+  },
+  "keywords": [
+    "client",
+    "sdk",
+    "react",
+    "flowvault"
+  ],
+  "author": "Skyflow",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/skyflowapi/skyflow-react-js.git",
+    "directory": "packages/skyflow-flowvault-react-js"
+  },
+  "engines": {
+    "node": ">=14.17",
+    "npm": ">=7.0"
+  },
+  "dependencies": {
+    "skyflow-flowvault-js": "^1.0.0",
+    "uuid": "14.0.0"
+  },
+  "peerDependencies": {
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+    "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+  }
+}

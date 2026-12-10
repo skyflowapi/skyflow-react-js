@@ -1,0 +1,9 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "removeComments": true,
+    "noEmit": true,
+    "rootDir": "../.."
+  },
+  "include": ["src", "typings.d.ts", "../../core"]
+}

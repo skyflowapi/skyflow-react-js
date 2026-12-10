@@ -1,39 +1,25 @@
 {
-  "name": "skyflow-react-js",
-  "preferGlobal": true,
-  "analyze": false,
-  "version": "2.5.5",
-  "description": "Skyflow React SDK",
-  "homepage": "https://github.com/skyflowapi/skyflow-react-js",
-  "main": "lib/index.js",
-  "types": "lib/index.d.ts",
-  "files": [
-    "lib"
+  "name": "skyflow-react-js-monorepo",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Skyflow React SDK monorepo (skyflow-react-js + skyflow-flowvault-react-js sharing @core).",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*"
   ],
   "scripts": {
-    "build": "tsc",
-    "test": "jest",
-    "test:cov": "jest --coverage",
-    "lint": "eslint src tests",
-    "lint:fix": "eslint --fix src tests",
-    "format": "prettier --write 'src/**/*.{js,jsx,ts,tsx,css,md,json}' 'tests/**/*.{js,jsx,ts,tsx,json}' --config ./.prettierrc",
+    "build": "npm run build --workspaces --if-present",
+    "type-check": "npm run type-check --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "test:cov": "npm run test:cov --workspaces --if-present",
+    "lint": "eslint core packages/*/src packages/*/tests",
+    "lint:fix": "eslint --fix core packages/*/src packages/*/tests",
+    "format": "prettier --write 'core/**/*.{ts,tsx}' 'packages/*/src/**/*.{js,jsx,ts,tsx,css,md,json}' 'packages/*/tests/**/*.{js,jsx,ts,tsx,json}' --config ./.prettierrc",
     "spellcheck": "cspell '**/*.{ts,tsx,js,jsx,md}'"
   },
-  "keywords": [
-    "client",
-    "sdk",
-    "react",
-    "js"
-  ],
-  "author": "Skyflow",
-  "license": "MIT",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/skyflowapi/skyflow-react-js.git"
-  },
   "engines": {
-    "node": ">=14.17",
-    "npm": ">=6.0"
+    "node": ">=18.14",
+    "npm": ">=7.0"
   },
   "devDependencies": {
     "@babel/core": "7.26.0",
@@ -64,14 +50,7 @@
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "ts-jest": "29.4.11",
+    "tsup": "8.5.1",
     "typescript": "6.0.3"
-  },
-  "dependencies": {
-    "skyflow-js": "^2.7.9",
-    "uuid": "14.0.0"
-  },
-  "peerDependencies": {
-    "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
-    "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
   }
 }
