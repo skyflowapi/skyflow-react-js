@@ -1,9 +1,6 @@
 import { renderHook } from '@testing-library/react'
 import { useImperativeHandle } from 'react';
-import Skyflow from 'skyflow-js';
-import CollectElement from 'skyflow-js/types/core/external/collect/collect-element';
-import RevealElement from 'skyflow-js/types/core/external/reveal/reveal-element';
-import ComposableElement from 'skyflow-js/types/core/external/collect/compose-collect-element';
+import Skyflow, { CollectElement, RevealElement, ComposableElement } from 'skyflow-js';
 import useErrorOverride from '../../src/hooks/OverrideError';
 
 describe('test useErrorOverride', () => {

@@ -4,8 +4,7 @@
 import React, { FC, useState } from 'react'
 import { ELEMENT_CREATED } from '../../utils/constants'
 import EventEmitter from '../../utils/event-emitter'
-import ComposableContainer from 'skyflow-js/types/core/external/collect/compose-collect-container';
-import Skyflow from 'skyflow-js'
+import Skyflow, { ComposableContainer } from 'skyflow-js'
 import { v4 as uuid } from 'uuid';
 export interface IComposableContainer {
   children?: React.ReactNode

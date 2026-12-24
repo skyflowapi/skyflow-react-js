@@ -1,6 +1,6 @@
 import React from 'react'
 import { SkyflowRevealElementProps } from 'elements'
-import RevealElement from 'skyflow-js/types/core/external/reveal/reveal-element'
+import { RevealElement } from 'skyflow-js'
 
 const useUpdateRevealElement = (
   props: SkyflowRevealElementProps,
