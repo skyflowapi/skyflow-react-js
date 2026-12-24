@@ -1,6 +1,5 @@
 import React from 'react'
-import CollectElement from 'skyflow-js/types/core/external/collect/collect-element'
-import ComposableElement from 'skyflow-js/types/core/external/collect/compose-collect-element'
+import { CollectElement, ComposableElement } from 'skyflow-js'
 import { ICollectElementOptions, SkyflowCollectElementProps } from '../../elements'
 import { createElementValueMatchRule } from '../../utils/helpers'
 

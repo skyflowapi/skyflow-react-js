@@ -4,8 +4,7 @@
 import * as React from 'react'
 import { render } from '@testing-library/react'
 import RevealElement from '../../src/elements/RevealElement'
-import RevealContainer from 'skyflow-js/types/core/external/reveal/reveal-container'
-import Skyflow from 'skyflow-js'
+import Skyflow, { RevealContainer } from 'skyflow-js'
 import useRevealContainer from '../../src/hooks/RevealContainer'
 
 jest.mock('../../src/hooks/RevealContainer')

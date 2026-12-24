@@ -1,9 +1,6 @@
 import { CollectElements, ComposableElements } from '../../elements'
-import Skyflow from 'skyflow-js'
-import { IValidationRule } from 'skyflow-js/types/utils/common'
+import Skyflow, { CollectContainer, ComposableContainer, ValidationRule as IValidationRule } from 'skyflow-js'
 import { SKYFLOW_ERROR_CODE } from '../errors'
-import CollectContainer from 'skyflow-js/types/core/external/collect/collect-container'
-import ComposableContainer from 'skyflow-js/types/core/external/collect/compose-collect-container'
 
 export const createElementValueMatchRule = (
   container: CollectContainer | ComposableContainer,

@@ -7,10 +7,7 @@ import {
   SkyflowRevealElementRef,
 } from 'elements';
 import { ForwardedRef, useImperativeHandle } from 'react';
-import CollectElement from 'skyflow-js/types/core/external/collect/collect-element';
-import RevealElement from 'skyflow-js/types/core/external/reveal/reveal-element';
-import Skyflow from 'skyflow-js';
-import ComposableElement from 'skyflow-js/types/core/external/collect/compose-collect-element';
+import Skyflow, { CollectElement, RevealElement, ComposableElement } from 'skyflow-js';
 
 const useErrorOverride = (
   element: CollectElement | ComposableElement | RevealElement | null,
