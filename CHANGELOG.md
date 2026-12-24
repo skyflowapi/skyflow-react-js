@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [Unreleased]
+## [2.6.0] - 2026-12-24
 ### Changed
 - Updated `skyflow-js` to 2.9.0. `collect()`, composable `collect()` and `insert()` no longer add a follow-up GET operation to fetch tokens; tokens are read from the insert response, so the client-side role no longer needs the ALLOW TOKENIZATION permission. The response structure is unchanged.
 - With `upsert`, when the operation updates an existing row, the response now contains tokens only for the columns sent in the request. Previously it contained tokens for every tokenized column in the row. If you need tokens for other columns of that row, send all the columns you need in the upsert, or fetch the tokens from your backend with a service account that has the required permissions.
