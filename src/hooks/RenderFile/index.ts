@@ -3,7 +3,7 @@
 */
 import { FileRenderElements } from '../../elements'
 import { useEffect, useState } from 'react'
-import RevealElement from 'skyflow-js/types/core/external/reveal/reveal-element';
+import { RevealElement } from 'skyflow-js'
 
 const useRenderFile = (id: string): RevealElement | undefined => {
   const [renderElement, setRenderElement] = useState<RevealElement>();

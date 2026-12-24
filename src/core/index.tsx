@@ -2,7 +2,7 @@
   Copyright (c) 2022 Skyflow, Inc. 
 */
 import React from 'react'
-import { Env, LogLevel } from 'skyflow-js/types/utils/common'
+import { Env, LogLevel } from 'skyflow-js'
 import { skyflowContext, useSkyflowInit } from './hook'
 
 export interface IConfig {

@@ -15,8 +15,7 @@ import InputFieldElement from '../../src/elements/InputField'
 import CardHolderNameElement from '../../src/elements/CardHolderName'
 import FileInputElement from '../../src/elements/FileInputElement'
 import ComposableContainer from '../../src/elements/ComposableContainer';
-import Skyflow from 'skyflow-js'
-import CollectContainer from 'skyflow-js/types/core/external/collect/collect-container'
+import Skyflow, { CollectContainer } from 'skyflow-js'
 
 const focusTrigger = jest.fn();
 const blurTrigger = jest.fn();

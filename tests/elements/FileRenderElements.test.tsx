@@ -4,8 +4,7 @@
 import * as React from 'react'
 import { render } from '@testing-library/react'
 import FileRenderElement from '../../src/elements/FileRenderElement'
-import RevealContainer from 'skyflow-js/types/core/external/reveal/reveal-container'
-import Skyflow from 'skyflow-js'
+import Skyflow, { RevealContainer } from 'skyflow-js'
 import useRevealContainer from '../../src/hooks/RevealContainer'
 
 const mountMock = jest.fn();

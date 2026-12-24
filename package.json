@@ -2,7 +2,7 @@
   "name": "skyflow-react-js",
   "preferGlobal": true,
   "analyze": false,
-  "version": "2.5.5",
+  "version": "2.5.5-dev.deb77a3",
   "description": "Skyflow React SDK",
   "homepage": "https://github.com/skyflowapi/skyflow-react-js",
   "main": "lib/index.js",
@@ -67,7 +67,7 @@
     "typescript": "6.0.3"
   },
   "dependencies": {
-    "skyflow-js": "^2.7.9",
+    "skyflow-js": "^2.9.0",
     "uuid": "14.0.0"
   },
   "peerDependencies": {

@@ -475,7 +475,7 @@ When the form is ready to be submitted, call the `collect(options?)` method on t
 
 - `tokens`: indicates whether tokens for the collected data should be returned or not. Defaults to 'true'
 - `additionalFields`: Non-PCI elements data to be inserted into the vault which should be in the `records` object format.
-- `upsert`: To support upsert operations while collecting data from Skyflow elements, pass the table and column marked as unique in the table. When an upsert updates an existing row, the response contains tokens only for the columns you sent. To get tokens for other columns in that row, send those columns in the upsert. You can also fetch the tokens from your backend with a service account that has the required permissions.
+- `upsert`: To support upsert operations while collecting data from Skyflow elements, pass the table and column marked as unique in the table. When an upsert updates an existing row, the response contains tokens only for the columns you sent. If you need tokens for other columns of that row, send all the columns you need in the upsert, or fetch the tokens from your backend with a service account that has the required permissions.
 
 ```javascript
 const options = {
@@ -1919,7 +1919,7 @@ The accepted `EXPIRATION_YEAR` values are
 When the form is ready to be submitted, call the `collect(options?)` method on the container object. The options parameter takes an object of optional parameters as follows:
 - `tokens`: Whether or not tokens for the collected data are returned. Defaults to 'true'
 - `additionalFields`: Non-PCI elements data to insert into the vault, specified in the records object format.
-- `upsert`: To support upsert operations, pass the table containing the data and a column marked as unique in that table. When an upsert updates an existing row, the response contains tokens only for the columns you sent. To get tokens for other columns in that row, send those columns in the upsert. You can also fetch the tokens from your backend with a service account that has the required permissions.
+- `upsert`: To support upsert operations, pass the table containing the data and a column marked as unique in that table. When an upsert updates an existing row, the response contains tokens only for the columns you sent. If you need tokens for other columns of that row, send all the columns you need in the upsert, or fetch the tokens from your backend with a service account that has the required permissions.
 
 ```javascript
 const options = {

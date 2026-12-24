@@ -2,15 +2,13 @@
   Copyright (c) 2022 Skyflow, Inc. 
 */
 import React, { FC } from 'react'
-import Skyflow from 'skyflow-js'
-import CollectElement from 'skyflow-js/types/core/external/collect/collect-element'
+import Skyflow, { CollectElement, ComposableElement } from 'skyflow-js'
 import { CollectElements, ComposableElements, SkyflowCollectElementProps, SkyflowCollectElementRef } from '..'
 import useCollectListeners from '../../hooks/CollectListner'
 import { ELEMENT_CREATED } from '../../utils/constants'
 import { SKYFLOW_ERROR_CODE } from '../../utils/errors'
 import { v4 as uuid } from 'uuid';
 import useUpdateElement from '../../hooks/UpdateElement'
-import ComposableElement from 'skyflow-js/types/core/external/collect/compose-collect-element'
 import { createElementValueMatchRule } from '../../utils/helpers'
 import useErrorOverride from '../../hooks/OverrideError'
 
