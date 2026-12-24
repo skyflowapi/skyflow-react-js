@@ -3,11 +3,7 @@
 */
 
 
-import { CardMetadata } from 'skyflow-js';
-import CollectContainer from 'skyflow-js/types/core/external/collect/collect-container'
-import ComposableContainer from 'skyflow-js/types/core/external/collect/compose-collect-container'
-import RevealContainer from 'skyflow-js/types/core/external/reveal/reveal-container'
-import { IValidationRule, RedactionType } from 'skyflow-js/types/utils/common'
+import { CardMetadata, CollectContainer, ComposableContainer, RevealContainer, ValidationRule as IValidationRule, RedactionType } from 'skyflow-js';
 
 export const FileRenderElements = {};
 export const CollectElements = {};
